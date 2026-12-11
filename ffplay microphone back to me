@@ -1,1 +1,0 @@
-ffplay -fs -f lavfi "amovie='audio\=Microphone Array (Intel® Smart Sound Technology for Digital Microphones)':f=dshow,adelay=300:all=1,asplit[a][out1];[a]showspectrum=s=1280x720:scale=log:start=80:stop=4000:slide=scroll:legend=1[out0]"
